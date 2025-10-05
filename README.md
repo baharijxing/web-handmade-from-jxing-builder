@@ -1,4 +1,4 @@
-# handmade-web-from-jxing-builder
+# web-handmade-from-jxing-builder
 
 untuk widthy gunakan w-screen
 
@@ -35,7 +35,7 @@ This website was automatically generated using **JXing Tech AI Website Builder**
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd handmade-web-from-jxing-builder
+cd web-handmade-from-jxing-builder
 ```
 
 2. Install dependencies:
@@ -81,7 +81,7 @@ This website is fully customizable! You can:
 ## 📄 Project Structure
 
 ```
-handmade-web-from-jxing-builder/
+web-handmade-from-jxing-builder/
 ├── app/                # Next.js app directory
 │   ├── globals.css     # Global styles
 │   ├── layout.tsx      # Root layout
